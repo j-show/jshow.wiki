@@ -3,7 +3,7 @@
 jShow是一个**开放式工具框架**。他被设计成同时支持`WebBrowser`、`Node.js`环境，它由`核心工具库`及`外挂组件`组成。
 
 - **`核心工具库`** 提供多种便捷的工具函数，他就像一个瑞士军刀，能帮助你简化代码，任何人都能用它创建属于自己的**工具库**，我们鼓励大家提交代码来丰富完善工具库。
-	- [`核心函数`](https://github.com/j-show/jShow/wiki/CTL_core_zh) 基础函数库，用于各种简单、复杂类型判断
+	- [`核心函数`](https://github.com/j-show/jShow/wiki/核心函数) 基础函数库，用于各种简单、复杂类型判断
 	- [`类扩展`](https://github.com/j-show/jShow/wiki/CTL_class_zh) 扩展基础类结构，完善事件、异常等操作方式
 	- [`异步扩展`](https://github.com/j-show/jShow/wiki/CTL_async_zh) 扩展异步函数，定义通用异步代码编码规范
 

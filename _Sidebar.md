@@ -21,7 +21,7 @@
 
 #### 核心工具库
 
-- [核心函数](https://github.com/j-show/jShow/wiki/CTL_core_zh)
+- [核心函数](https://github.com/j-show/jShow/wiki/核心函数)
 - [类扩展](https://github.com/j-show/jShow/wiki/CTL_class_zh)
 - [异步扩展](https://github.com/j-show/jShow/wiki/CTL_async_zh)
 
