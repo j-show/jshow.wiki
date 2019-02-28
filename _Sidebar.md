@@ -2,9 +2,9 @@
 
 #### Core tool library
 
-- [core function](https://github.com/j-show/jShow/wiki/CTL_core_en)
-- [class extensions](https://github.com/j-show/jShow/wiki/CTL_class_en)
-- [async extensions](https://github.com/j-show/jShow/wiki/CTL_async_en)
+- [core function](https://github.com/j-show/jShow/wiki/core_function)
+- [class extensions](https://github.com/j-show/jShow/wiki/class_extensions)
+- [async extensions](https://github.com/j-show/jShow/wiki/async_extensions)
 
 #### external components
 
