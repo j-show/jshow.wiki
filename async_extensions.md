@@ -109,6 +109,7 @@
 			- Deferred object must use the return object of the Promise function for the function to trigger the event
 		- Parameters
 			- `own` this object of the callback function
+			- `max` Maximum number of triggers for progress events
 		- Return
 			- this
 	- `done(func)`
@@ -196,15 +197,23 @@
 	- Extending asynchronous chained objects
 	- Function Extensions for Promise
 - Class Function
-	- `create(callback)`
+	- `create([callback], [simple=false])`
 		- Note
 			- Class object Initialization
 		- Parameters
 			- `callback` callback function after all callbacks are triggered
+			- `simple` Whether it's a simple mode
+				- simple=true，`warn`、`progress` Event takes effect
+				- simple=false，`warn`、`progress` Invalid event
 		- Return
 			- object
 - Object Function
-	- `promise()`
+	- `promise([max])`
+		- Note
+			- Return Promise object
+			- By setting max, you can use the `notify` function to trigger progress events
+		- Parameters
+			- `max` Maximum number of triggers for progress events
 		- Return
 			- Promise object
 	- `done(func)`
@@ -231,6 +240,24 @@
 			- `func` callback function
 		- Return
 			- this
+	- `warn(func)`
+		- Note
+			- Binding Warning Event callback function, allowing multiple bindings
+			- Warning event allows multiple triggers
+			- triggered by the `alarm` function
+		- Parameters
+			- `func` callback function
+		- Return
+			- this
+	- `progress(func)`
+		- Note
+			- Binding Progress event callback function, allowing multiple bindings
+			- Progress events allow multiple triggers
+			- triggered by the `notify` function，Automatically triggers the `done' function when the number of triggers reaches the upper limit
+		- Parameters
+			- `func` callback function
+		- Return
+			- this 
 	- `resolve(arg)`
 		- Note
 			- Trigger `done` event
@@ -241,6 +268,20 @@
 	- `reject(arg)`
 		- Note
 			- Trigger `fail` event
+		- Parameters
+			- `arg` Passing parameters
+		- Return
+			- this
+	- `alarm(arg)`
+		- Note
+			- Trigger `warn` event
+		- Parameters
+			- `arg` Passing parameters
+		- Return
+			- this
+	- `notify(arg)`
+		- Note
+			- Trigger `progress` event
 		- Parameters
 			- `arg` Passing parameters
 		- Return
