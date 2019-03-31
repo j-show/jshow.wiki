@@ -3,9 +3,9 @@
 jShow is an **open tool framework**. It's designed to support both `WebBrowser`, `Node.js` environment, it's composed of `core tool library` and `external components`.
 
 - **`core tool library`** It's like a Swiss army knife. It helps you simplify your code. Anyone can use it to create their own **tool library**.
-	- [`core`](https://github.com/j-show/jShow/wiki/CTL_core_en) Basic function library for a variety of simple, complex types of judgment
-	- [`class extensions`](https://github.com/j-show/jShow/wiki/CTL_class_en) Extend the basic class structure and improve the operation mode of events, exceptions, etc.
-	- [`async extensions`](https://github.com/j-show/jShow/wiki/CTL_async_en) Extend asynchronous functions to define generic asynchronous code encoding specifications
+	- [`core`](https://github.com/j-show/jShow/wiki/core_function) Basic function library for a variety of simple, complex types of judgment
+	- [`class extensions`](https://github.com/j-show/jShow/wiki/class_extensions) Extend the basic class structure and improve the operation mode of events, exceptions, etc.
+	- [`async extensions`](https://github.com/j-show/jShow/wiki/async_extensions) Extend asynchronous functions to define generic asynchronous code encoding specifications
 
 - **`external components`** Automatically identify environmental patterns, follow the light component principle, load the following components as needed
 	- [`module loading framework`](https://github.com/j-show/jShow/wiki/EC_cmd_en) Modular development framework, with async function as the core, asynchronous load page module
